@@ -51,7 +51,7 @@ When recording a new decision, use this structure:
 - Cons: Requires maintenance, may feel bureaucratic for small changes
 
 **Outcome:** Created four documentation files:
-- `PRINCIPAL_ENGINEER_COMPOSER_TEMPLATE.md`: Standardizes AI-assisted development
+- `AI_COMPOSER_TEMPLATE.md`: Standardizes AI-assisted development
 - `PR_REVIEW_CHECKLIST.md`: Ensures consistent PR reviews
 - `ARCHITECTURE_DECISIONS.md`: This file, for recording decisions
 - `EVAL_STRATEGY.md`: Defines evaluation and testing standards

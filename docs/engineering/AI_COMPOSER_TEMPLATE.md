@@ -1,4 +1,4 @@
-# Principal Engineer Composer Template
+# AI Composer Template
 
 ## Purpose
 
