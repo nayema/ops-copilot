@@ -29,6 +29,24 @@ The API will be available at `http://localhost:8000`
 pytest
 ```
 
+Tests run automatically on pull requests via GitHub Actions CI.
+
+## Docker
+
+### Build the Docker image
+
+```bash
+docker build -t ops-copilot .
+```
+
+### Run the container
+
+```bash
+docker run -p 8000:8000 ops-copilot
+```
+
+The API will be available at `http://localhost:8000`
+
 ## API Endpoints
 
 ### POST /chat
