@@ -2,6 +2,15 @@
 
 A minimal FastAPI service for chat operations with structured logging and tracing.
 
+## About This Project
+
+This project was entirely built by an AI agent following professional engineering standards. The templates and standards used for development are documented in [`docs/engineering/`](docs/engineering/), including:
+
+- **PRINCIPAL_ENGINEER_COMPOSER_TEMPLATE.md**: Standardized template for AI-assisted development
+- **PR_REVIEW_CHECKLIST.md**: Checklist for consistent PR reviews
+- **ARCHITECTURE_DECISIONS.md**: Record of architectural choices
+- **EVAL_STRATEGY.md**: Evaluation and testing standards
+
 ## Setup
 
 1. Create a virtual environment (optional but recommended):
