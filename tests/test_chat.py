@@ -33,3 +33,21 @@ def test_chat_endpoint():
         re.IGNORECASE
     )
     assert uuid_pattern.match(data["trace_id"]) is not None
+
+
+def test_chat_endpoint_missing_user_message():
+    response = client.post(
+        "/chat",
+        json={"thread_id": None}
+    )
+    
+    assert response.status_code == 422
+
+
+def test_chat_endpoint_empty_body():
+    response = client.post(
+        "/chat",
+        json={}
+    )
+    
+    assert response.status_code == 422
